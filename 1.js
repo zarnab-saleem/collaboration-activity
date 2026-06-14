@@ -155,7 +155,7 @@ headerLeftArea.className = 'flex items-center gap-2';
 headerTopRow.appendChild(headerLeftArea);
 
 let iconSlotArea = document.createElement('div');
-iconSlotArea.className = 'w-8 h-8 rounded-full bg-white/5 flex items-center justify-center';
+iconSlotArea.className = 'w-8 h-8 rounded-full bg-white/10 bg-[url("lamp.png")] bg-cover bg-center  rounded-[40px] bg-white/5 flex items-center justify-center';
 headerLeftArea.appendChild(iconSlotArea);
 
 let textInfoBox = document.createElement('div');
@@ -186,7 +186,7 @@ colorContainerBox.appendChild(colorHeadRow);
 
 // Color icon element
 let colorIconSlot = document.createElement('div');
-colorIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("")] bg-cover bg-center  rounded-[40px]';
+colorIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("art.png")] bg-cover bg-center  rounded-[40px]';
 colorHeadRow.appendChild(colorIconSlot);
 
 let colorTitleText = document.createElement('span');
@@ -211,7 +211,7 @@ intensityHeadRow.appendChild(intensityLeftGroup);
 
 // Intensity icon element
 let intensityIconSlot = document.createElement('div');
-intensityIconSlot.className = 'w-4 h-4 bg-white/10 rounded';
+intensityIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("brightness.png")] bg-cover bg-center  rounded-[40px]';
 intensityLeftGroup.appendChild(intensityIconSlot);
 
 let intensityTitleText = document.createElement('span');
@@ -225,7 +225,7 @@ intensityPercentText.textContent = '79%';
 intensityHeadRow.appendChild(intensityPercentText);
 
 let intensitySliderBar = document.createElement('div');
-intensitySliderBar.className = 'w-full h-3 bg-white/5 border border-white/5 rounded-full';
+intensitySliderBar.className = 'w-full h-3  border   bg-cover bg-center border-white/5 rounded-full';
 intensityContainerBox.appendChild(intensitySliderBar);
 
 // --- Schedule Section ---
@@ -239,7 +239,7 @@ scheduleContainerBox.appendChild(scheduleHeadRow);
 
 // Schedule icon element
 let scheduleIconSlot = document.createElement('div');
-scheduleIconSlot.className = 'w-4 h-4 bg-white/10 rounded';
+scheduleIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("time-management.png")] bg-cover bg-center  rounded-[40px]';
 scheduleHeadRow.appendChild(scheduleIconSlot);
 
 let scheduleTitleText = document.createElement('span');
