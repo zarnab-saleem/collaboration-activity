@@ -223,7 +223,7 @@ let intensityPercentText = document.createElement('span');
 intensityPercentText.className = 'text-white font-bold text-[11px]';
 intensityPercentText.textContent = '79%';
 intensityHeadRow.appendChild(intensityPercentText);
-
+ 
 let intensitySliderBar = document.createElement('div');
 intensitySliderBar.className = 'w-full h-3  border   bg-cover bg-center border-white/5 rounded-full';
 intensityContainerBox.appendChild(intensitySliderBar);
