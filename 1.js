@@ -8,11 +8,11 @@ maincontainer2.className = ' w-[79%] h-[590px] bg-white/10  border border-white/
 
 let maindiv = document.createElement('div');
 maincontainer2.appendChild(maindiv);
-maindiv.className = ' w-[70%] h-[570px]  gap-2 flex justify-center flex-col items-center  rounded-[50px]'
+maindiv.className = ' w-[70%] h-[570px] gap-2 flex justify-center flex-col items-center  rounded-[50px]'
 
 let maindivc1 = document.createElement('div');
 maindiv.appendChild(maindivc1);
-maindivc1.className = 'w-[97%] h-[270px]  flex justify-center items-center backdrop-blur-lg rounded-[20px]'
+maindivc1.className = 'w-[97%] h-[270px] flex justify-center items-center backdrop-blur-lg rounded-[20px]'
 
 let maindivc2 = document.createElement('div');
 maindiv.appendChild(maindivc2);
@@ -22,7 +22,6 @@ let maindivc2_leftside = document.createElement('div');
 maindivc2.appendChild(maindivc2_leftside);
 maindivc2_leftside.className = 'w-[41%] h-[270px]  gap-2 flex flex-col justify-center items-center  rounded-[20px]'
 
-// yh wala side cols hain ok inky name change hony hain abhii 
 
 leftside_c1 = document.createElement('div');
 maindivc2_leftside.appendChild(leftside_c1);
@@ -57,7 +56,6 @@ key.className = 'w-[14%] h-[29px] ml-[17%] flex bg-[url("on-off.png")]  bg-cente
 
 
 
-// yh ab woh wala code hai jahan netfilx ky choty chotyy cards ban ny hain ik 
 leftside_c1_c2 = document.createElement('div');
 leftside_c1.appendChild(leftside_c1_c2);
 leftside_c1_c2.className = 'w-[93%] h-[40px] flex ml-[2%] justify-start items-center '
@@ -74,17 +72,12 @@ let boxlogoplus = document.createElement('div')
 boxlogoplus.className = 'w-[15%] h-[35px] border border-gray-300 bg-[url("smallplus.png")] p-1 bg-center bg-no-repeat rounded-lg mx-1';    
 
 
-// yh ab c2 hai lftside ka
-
 leftside_c2 = document.createElement('div');
 maindivc2_leftside.appendChild(leftside_c2);
 leftside_c2.className = 'w-[100%] h-[142px]  flex flex-col bg-black/15  shadow-lg border border-gray-200 justify-center items-center backdrop-blur-lg rounded-[20px]'
 
-
-
 leftside_c2.className = 'relative w-full h-[140px] p-4 border border-white/10 backdrop-blur-lg rounded-[20px] bg-white/5';
 
-// Top Left: Icon + Title + Security
 let leftGroup = document.createElement('div');
 leftGroup.className = 'flex items-center gap-2';
 leftside_c2.appendChild(leftGroup);
@@ -107,7 +100,6 @@ subTitle.className = 'text-white/50 text-[10px]';
 subTitle.textContent = 'Security';
 textGroup.appendChild(subTitle);
 
-// Bottom Left: Avatars + Last entry
 let bottomGroup = document.createElement('div');
 bottomGroup.className = 'absolute bottom-4 left-4 flex flex-col gap-1';
 leftside_c2.appendChild(bottomGroup);
@@ -129,14 +121,12 @@ lastEntry.className = 'text-white/40 text-[9px]';
 lastEntry.textContent = 'Last entry 07:34 AM';
 bottomGroup.appendChild(lastEntry);
 
-// Top Right: Lock Button
 let lockBtn = document.createElement('div');
     lockBtn.style.backgroundImage = "url('lo.png')";
 
 lockBtn.className = 'absolute top-4 right-4 w-6 h-6 bg-[red] bg-center bg-no-repeat rounded-full bg-white/5 flex items-center justify-center text-green-500 border border-white/10';
 leftside_c2.appendChild(lockBtn);
 
-// Bottom Right: Plus Button
 let plusBtn = document.createElement('div');
 plusBtn.className = 'absolute bottom-4 right-4 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-white/50 border border-white/10';
 plusBtn.textContent = '+';
@@ -184,7 +174,6 @@ let colorHeadRow = document.createElement('div');
 colorHeadRow.className = 'flex items-center gap-2 text-white font-bold text-[11px]';
 colorContainerBox.appendChild(colorHeadRow);
 
-// Color icon element
 let colorIconSlot = document.createElement('div');
 colorIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("art.png")] bg-cover bg-center  rounded-[40px]';
 colorHeadRow.appendChild(colorIconSlot);
@@ -209,7 +198,6 @@ let intensityLeftGroup = document.createElement('div');
 intensityLeftGroup.className = 'flex items-center gap-2';
 intensityHeadRow.appendChild(intensityLeftGroup);
 
-// Intensity icon element
 let intensityIconSlot = document.createElement('div');
 intensityIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("brightness.png")] bg-cover bg-center  rounded-[40px]';
 intensityLeftGroup.appendChild(intensityIconSlot);
@@ -228,7 +216,6 @@ let intensitySliderBar = document.createElement('div');
 intensitySliderBar.className = 'w-full h-3  border   bg-cover bg-center border-white/5 rounded-full';
 intensityContainerBox.appendChild(intensitySliderBar);
 
-// --- Schedule Section ---
 let scheduleContainerBox = document.createElement('div');
 scheduleContainerBox.className = 'flex flex-col gap-2';
 rightSideMainBox.appendChild(scheduleContainerBox);
@@ -237,7 +224,6 @@ let scheduleHeadRow = document.createElement('div');
 scheduleHeadRow.className = 'flex items-center gap-2 text-white font-bold text-[11px]';
 scheduleContainerBox.appendChild(scheduleHeadRow);
 
-// Schedule icon element
 let scheduleIconSlot = document.createElement('div');
 scheduleIconSlot.className = 'w-6 h-6 bg-white/10 bg-[url("time-management.png")] bg-cover bg-center  rounded-[40px]';
 scheduleHeadRow.appendChild(scheduleIconSlot);
@@ -251,7 +237,6 @@ let scheduleItemsRow = document.createElement('div');
 scheduleItemsRow.className = 'flex gap-2';
 scheduleContainerBox.appendChild(scheduleItemsRow);
 
-// --- Box On ---
 let boxOn = document.createElement('div');
 boxOn.className = 'flex-1 bg-white/5 border border-white/10 rounded-[30px] flex items-stretch text-white overflow-hidden';
 scheduleItemsRow.appendChild(boxOn);
@@ -266,7 +251,6 @@ timeOn.className = 'bg-white/10 rounded-[20px] flex-1 flex items-center justify-
 timeOn.textContent = '05:00 PM';
 boxOn.appendChild(timeOn);
 
-// --- Box Off ---
 let boxOff = document.createElement('div');
 boxOff.className = 'flex-1 bg-white/5 border border-white/10 rounded-[30px] flex items-stretch text-white overflow-hidden';
 scheduleItemsRow.appendChild(boxOff);
